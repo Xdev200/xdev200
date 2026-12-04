@@ -10,11 +10,7 @@
 
 📍 Jamshedpur, India &nbsp;·&nbsp; 🟢 **Open to Vibe Coder / AI-Native Engineer / Software Engineer roles** (remote or India)
 
-<a href="https://www.taqnik.in"><img src="https://img.shields.io/badge/Portfolio-taqnik.in-ff7a1a?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/xdev200"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/xdev200/"><img src="https://img.shields.io/badge/Instagram-@xdev200-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://x.com/xdev_200"><img src="https://img.shields.io/badge/X-@xdev__200-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://xdev.hashnode.dev/"><img src="https://img.shields.io/badge/Blog-Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/></a>
 <a href="mailto:madhusudan707@gmail.com"><img src="https://img.shields.io/badge/Email-madhusudan707%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
