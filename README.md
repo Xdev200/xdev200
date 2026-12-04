@@ -10,11 +10,7 @@
 
 📍 Jamshedpur, India &nbsp;·&nbsp; 🟢 **Open to Vibe Coder / AI-Native Engineer / Software Engineer roles** (remote or India)
 
-<a href="https://www.taqnik.in"><img src="https://img.shields.io/badge/Portfolio-taqnik.in-ff7a1a?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/xdev200"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/xdev200/"><img src="https://img.shields.io/badge/Instagram-@xdev200-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://x.com/xdev_200"><img src="https://img.shields.io/badge/X-@xdev__200-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://xdev.hashnode.dev/"><img src="https://img.shields.io/badge/Blog-Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/></a>
 <a href="mailto:madhusudan707@gmail.com"><img src="https://img.shields.io/badge/Email-madhusudan707%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
@@ -73,64 +69,64 @@ I'm a developer from Jamshedpur who builds and ships products. I take an idea fr
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mediq.taqnik.in/"><img src="assets/thumbs/mediq.webp" alt="MediQ" width="100%"/></a>
+      <a href="https://mediq.taqnik.in/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/mediq.webp" alt="MediQ" width="100%"/></a>
       <br/>
-      <strong><a href="https://mediq.taqnik.in/">MediQ</a></strong><br/>
+      <strong><a href="https://mediq.taqnik.in/" target="_blank" rel="noopener noreferrer">MediQ</a></strong><br/>
       AI health coach that turns meals, workouts, sleep and wearables into clear next-step advice.<br/>
       <code>Android</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://fluent.taqnik.in/"><img src="assets/thumbs/fluent.webp" alt="Fluent" width="100%"/></a>
+      <a href="https://fluent.taqnik.in/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/fluent.webp" alt="Fluent" width="100%"/></a>
       <br/>
-      <strong><a href="https://fluent.taqnik.in/">Fluent</a></strong><br/>
+      <strong><a href="https://fluent.taqnik.in/" target="_blank" rel="noopener noreferrer">Fluent</a></strong><br/>
       Private English speaking coach with instant, explainable scores computed on your device.<br/>
       <code>Android</code> <code>iPhone</code> <code>iPad</code> <code>Mac</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gbg.taqnik.in/"><img src="assets/thumbs/gbg.webp" alt="Grow Baby Grow" width="100%"/></a>
+      <a href="https://gbg.taqnik.in/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/gbg.webp" alt="Grow Baby Grow" width="100%"/></a>
       <br/>
-      <strong><a href="https://gbg.taqnik.in/">Grow Baby Grow</a></strong><br/>
+      <strong><a href="https://gbg.taqnik.in/" target="_blank" rel="noopener noreferrer">Grow Baby Grow</a></strong><br/>
       Clinical-grade pediatric milestone, growth-chart and vaccination tracking based on AIIMS New Delhi guidelines. Data stays on-device.<br/>
       <code>Android</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://radhanaamjap.taqnik.in/"><img src="assets/thumbs/radhanaamjap.webp" alt="Radha Naam Jap" width="100%"/></a>
+      <a href="https://radhanaamjap.taqnik.in/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/radhanaamjap.webp" alt="Radha Naam Jap" width="100%"/></a>
       <br/>
-      <strong><a href="https://radhanaamjap.taqnik.in/">Radha Naam Jap</a></strong><br/>
+      <strong><a href="https://radhanaamjap.taqnik.in/" target="_blank" rel="noopener noreferrer">Radha Naam Jap</a></strong><br/>
       A little Krishna on your Mac desktop chanting राधा राधा on his mala, with floating Hindi text and a naam-jap counter.<br/>
       <code>macOS</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://coding-panda.taqnik.in/"><img src="assets/thumbs/coding-panda.webp" alt="Coding Panda" width="100%"/></a>
+      <a href="https://coding-panda.taqnik.in/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/coding-panda.webp" alt="Coding Panda" width="100%"/></a>
       <br/>
-      <strong><a href="https://coding-panda.taqnik.in/">Coding Panda</a></strong><br/>
+      <strong><a href="https://coding-panda.taqnik.in/" target="_blank" rel="noopener noreferrer">Coding Panda</a></strong><br/>
       Frontend &amp; AI journal: articles and experiments on frontend engineering, system design and generative AI.<br/>
       <code>Next.js</code> <code>React</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ipurge.taqnik.in/"><img src="assets/thumbs/ipurge.webp" alt="iPurge" width="100%"/></a>
+      <a href="https://ipurge.taqnik.in/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/ipurge.webp" alt="iPurge" width="100%"/></a>
       <br/>
-      <strong><a href="https://ipurge.taqnik.in/">iPurge</a></strong><br/>
+      <strong><a href="https://ipurge.taqnik.in/" target="_blank" rel="noopener noreferrer">iPurge</a></strong><br/>
       Simple native Mac cleaner that clears caches, leftovers and old builds and moves everything to the Trash.<br/>
       <code>macOS</code> <code>Native</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hanoi-nu.vercel.app/"><img src="assets/thumbs/hanoi.webp" alt="Hanoi" width="100%"/></a>
+      <a href="https://hanoi-nu.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/hanoi.webp" alt="Hanoi" width="100%"/></a>
       <br/>
-      <strong><a href="https://hanoi-nu.vercel.app/">Hanoi</a></strong><br/>
+      <strong><a href="https://hanoi-nu.vercel.app/" target="_blank" rel="noopener noreferrer">Hanoi</a></strong><br/>
       Tower of Hanoi puzzle for Android: customize pegs and disks, compare your moves to optimal algorithms, and see recursion in action.<br/>
       <code>Android</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://shape-master-six.vercel.app/"><img src="assets/thumbs/shape-master.webp" alt="Shape Master" width="100%"/></a>
+      <a href="https://shape-master-six.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="assets/thumbs/shape-master.webp" alt="Shape Master" width="100%"/></a>
       <br/>
-      <strong><a href="https://shape-master-six.vercel.app/">Shape Master</a></strong><br/>
+      <strong><a href="https://shape-master-six.vercel.app/" target="_blank" rel="noopener noreferrer">Shape Master</a></strong><br/>
       Geometric drawing game — draw with precision, race the clock, and unlock 20+ levels. Play on the web or on Android.<br/>
       <code>Android</code> <code>Web</code>
     </td>
