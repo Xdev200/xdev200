@@ -134,6 +134,15 @@ I'm a developer from Jamshedpur who builds and ships products. I take an idea fr
       <code>Android</code> <code>Web</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://xdev200.github.io/"><img src="assets/thumbs/portfolio.webp" alt="xdev200 portfolio" width="100%"/></a>
+      <br/>
+      <strong><a href="https://xdev200.github.io/">xdev200 Portfolio</a></strong><br/>
+      My personal site: a draggable pendulum hero, featured projects, experience, skills and a downloadable resume.<br/>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Canvas</code>
+    </td>
+  </tr>
 </table>
 
 ## 📊 GitHub stats
