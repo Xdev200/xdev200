@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./assets/xdev200-hero.jpg" alt="xdev200 — Vibe Coder · AI-Native Engineer" width="100%"/>
+<img src="./assets/xdev200-hero-agentic.jpg" alt="xdev200 — Agentic Engineer · AI-Native Engineer" width="100%"/>
 
 # Hi, I'm Madhusudan Das 👋
 
-### xdev200 · Vibe Coder & AI-Native Engineer
+### xdev200 · Agentic Engineer & AI-Native Engineer
 
 **I ship real products with AI coding agents: Mac apps, Android/iOS apps, and web tools. I also build learning sites for DSA, OOPS and system design in Hinglish.**
 
-📍 Jamshedpur, India &nbsp;·&nbsp; 🟢 **Open to Vibe Coder / AI-Native Engineer / Software Engineer roles** (remote or India)
+📍 Jamshedpur, India &nbsp;·&nbsp; 🟢 **Open to Agentic Engineer / AI-Native Engineer / Software Engineer roles** (remote or India)
 
 <a href="https://www.linkedin.com/in/xdev200"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:madhusudan707@gmail.com"><img src="https://img.shields.io/badge/Email-madhusudan707%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -33,7 +33,7 @@ I'm a developer from Jamshedpur who builds and ships products. I take an idea fr
 
 | Looking for | Details |
 |---|---|
-| **Roles** | Vibe Coder · AI-Native Engineer · Software Engineer (full-stack / mobile) |
+| **Roles** | Agentic Engineer · AI-Native Engineer · Software Engineer (full-stack / mobile) |
 | **Where** | Remote, or on-site in India |
 | **What I bring** | Ships fast, owns the product end to end, communicates clearly |
 | **Best way to reach me** | [LinkedIn](https://www.linkedin.com/in/xdev200) or [email](mailto:madhusudan707@gmail.com) |
@@ -136,10 +136,26 @@ I'm a developer from Jamshedpur who builds and ships products. I take an idea fr
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://xdev200.github.io/"><img src="assets/thumbs/portfolio.webp" alt="xdev200 portfolio" width="100%"/></a>
+      <a href="https://arkoo.taqnik.in/"><img src="assets/thumbs/arkoo.webp" alt="ARKOO" width="100%"/></a>
+      <br/>
+      <strong><a href="https://arkoo.taqnik.in/">ARKOO</a></strong><br/>
+      Free browser arcade where you discover and instantly play HTML5 games across puzzle, strategy, racing, RPG and retro arcade, with a new game every day. No downloads, no sign-up.<br/>
+      <code>Web</code> <code>HTML5 Games</code> <code>Browser Arcade</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://arcade-game-factory.taqnik.in/"><img src="assets/thumbs/arcade-game-factory.webp" alt="Arcade Game Factory" width="100%"/></a>
+      <br/>
+      <strong><a href="https://arcade-game-factory.taqnik.in/">Arcade Game Factory</a></strong><br/>
+      The AI game studio behind ARKOO: an AI agent that designs, builds, tests and ships a brand-new, original browser game every day, and only releases it once every check passes.<br/>
+      <code>Web</code> <code>AI Agents</code> <code>HTML5 Games</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://xdev200.github.io/"><img src="assets/thumbs/portfolio-agentic.webp" alt="xdev200 portfolio" width="100%"/></a>
       <br/>
       <strong><a href="https://xdev200.github.io/">xdev200 Portfolio</a></strong><br/>
-      My personal site: a draggable pendulum hero, featured projects, experience, skills and a downloadable resume.<br/>
+      My personal site: featured projects, experience, skills and a downloadable resume.<br/>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Canvas</code>
     </td>
   </tr>
@@ -156,7 +172,7 @@ I'm a developer from Jamshedpur who builds and ships products. I take an idea fr
 
 ## 🤝 Let's talk
 
-Hiring for an **AI-native / vibe-coding / full-stack** role, or want a **live walkthrough of any private project above**? Message me on [LinkedIn](https://www.linkedin.com/in/xdev200) or [email](mailto:madhusudan707@gmail.com).
+Hiring for an **AI-native / agentic / full-stack** role, or want a **live walkthrough of any private project above**? Message me on [LinkedIn](https://www.linkedin.com/in/xdev200) or [email](mailto:madhusudan707@gmail.com).
 
 <div align="center">
 
